@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there
+
+I build self-contained web and native apps and tools, with a focus on browser-native solutions and minimal dependencies.
+
+### Projects
+
+- **DeepBlue IDE**: a browser-based development environment with real-time collaborative editing.
+- **P2P Chat**: peer-to-peer messaging over WebRTC, hosted at [proelectriccoder.github.io](https://proelectriccoder.github.io).
+- **SEP Encryptor**: a native Windows encryption tool (CLI and GUI) that is byte-compatible with a web encryption scheme.
+- **Browser Recording Tool**: a single-file HTML tool for recording and capturing web content.
+- **Idle Clicker Game** and **Stickman Launcher**: browser games built with vanilla HTML, CSS, and JavaScript.
+
+### Stack
+
+- Frontend: vanilla JavaScript (ES modules), CodeMirror 6, Yjs
+- Backend and infrastructure: Cloudflare Pages and Durable Objects, Firebase
+- Native: C++, CMake, OpenSSL
 
 <!--
-**ProElectricCoder/ProElectricCoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+This repository is special because this README appears on the GitHub profile page.
+Ideas for additions: current focus, what I am learning, what I am looking to collaborate on, how to reach me.
 -->
