@@ -10,6 +10,12 @@ I build self-contained web and native apps and tools, with a focus on browser-na
 - **Browser Recording Tool**: a single-file HTML tool for recording and capturing web content.
 - **Idle Clicker Game** and **Stickman Launcher**: browser games built with vanilla HTML, CSS, and JavaScript.
 
+### Recent activity
+
+<!-- RECENT:START -->
+<img src="assets/recent-activity.svg" alt="Recently updated repositories" />
+<!-- RECENT:END -->
+
 ### Stack
 
 - Frontend: vanilla JavaScript (ES modules), CodeMirror 6, Yjs
