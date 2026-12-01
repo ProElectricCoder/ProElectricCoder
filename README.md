@@ -7,7 +7,7 @@ I build self-contained web and native apps and tools, with a focus on browser-na
 - **DeepBlue IDE**: a browser-based development environment with real-time collaborative editing.
 - **P2P Chat**: peer-to-peer messaging over WebRTC, hosted at [proelectriccoder.github.io](https://proelectriccoder.github.io).
 - **SEP Encryptor**: a native Windows encryption tool (CLI and GUI) that is byte-compatible with a web encryption scheme.
-- **Browser Recording Tool**: a single-file HTML tool for recording and capturing web content.
+- **Ampere - The New Tab Extension**: a browser extension that replaces the new tab page.
 - **Idle Clicker Game** and **Stickman Launcher**: browser games built with vanilla HTML, CSS, and JavaScript.
 
 ### Recent activity
