@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Generative Voronoi pattern">
-<rect width="1200" height="400" fill="#0d1117"/>
 <g stroke="#0d1117" stroke-width="2" stroke-linejoin="round">
 <path d="M0.0 87.1 L0.0 27.0 L8.5 82.8 Z" fill="hsl(141.4 60.4% 29.1%)"/>
 <path d="M0.0 202.2 L0.0 158.6 L9.1 196.7 Z" fill="hsl(181.7 61.7% 30.1%)"/>

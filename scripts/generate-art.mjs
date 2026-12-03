@@ -107,7 +107,6 @@ for (let i = 0; i < sites.length; i++) {
 }
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Generative Voronoi pattern">
-<rect width="${W}" height="${H}" fill="#0d1117"/>
 <g stroke="#0d1117" stroke-width="2" stroke-linejoin="round">
 ${paths.join("\n")}
 </g>
