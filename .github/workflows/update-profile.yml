@@ -23,6 +23,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate daily Voronoi art
+        run: node scripts/generate-art.mjs
+
       - name: Commit changes if any
         run: |
           git config user.name "github-actions[bot]"

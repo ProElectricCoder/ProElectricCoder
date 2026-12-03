@@ -2,6 +2,10 @@
 
 I build self-contained web and native apps and tools, with a focus on browser-native solutions and minimal dependencies.
 
+<p align="center">
+  <img src="assets/art.svg" alt="Generative Voronoi pattern that changes daily" width="100%" />
+</p>
+
 ### Projects
 
 - **DeepBlue IDE**: a browser-based development environment with real-time collaborative editing.
